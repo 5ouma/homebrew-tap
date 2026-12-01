@@ -31,7 +31,7 @@ jobs:
 
   get-app-name:
     name: 🤖 Get GitHub App Name
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     environment:
       name: CI-Checker
       deployment: false
@@ -58,7 +58,7 @@ jobs:
     name: 🔀 Merge PR
     needs: [merge-gatekeeper, get-app-name]
     if: ${{ github.event.pull_request.user.login == needs.get-app-name.outputs.app-name && startsWith(github.head_ref, 'bump-') }}
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     environment:
       name: CI-Checker
       deployment: false
