@@ -10,7 +10,7 @@ workflows:
         - 'homebrew/actions@fc695c54c2032716dd4cedd007489c8e32fc8a5d'
     '.github/workflows/ci-checker.yml':
         - 'actions/create-github-app-token@v3.4.0'
-        - 'upsidr/merge-gatekeeper@v2.0.0'
+        - 'upsidr/merge-gatekeeper@v2.1.0'
     '.github/workflows/ci.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -84,8 +84,8 @@ dependencies:
         commit: 'sha1-062bca0919bc9d6e66755cc05074b70c77e111fc'
         owner_id: 64617429
         repo_id: 560608915
-    'upsidr/merge-gatekeeper@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-bcae4dd95601d7f4dec78eac18d17f372efbd7dd'
+    'upsidr/merge-gatekeeper@v2.1.0':
+        ref: 'v2.1.0'
+        commit: 'sha1-b4c7f4e9c642b0f8430923df38afdcb6f34a90f4'
         owner_id: 46658952
         repo_id: 391836204
