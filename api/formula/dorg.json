@@ -9,17 +9,17 @@
   "license": "MIT",
   "homepage": "https://github.com/5ouma/dorg",
   "versions": {
-    "stable": "1.1.2",
+    "stable": "1.1.3",
     "head": "HEAD",
     "bottle": false
   },
   "urls": {
     "stable": {
-      "url": "https://github.com/5ouma/dorg/archive/refs/tags/v1.1.2.tar.gz",
+      "url": "https://github.com/5ouma/dorg/archive/refs/tags/v1.1.3.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "e42e04621f6026d11174c07a7156f4582aaf4f3bad78b33723353f79ef76e8ce"
+      "checksum": "7c1737005daa5864a9a3b7f751166bc04643c165fc521d2c8e2419847dca8f6e"
     },
     "head": {
       "url": "https://github.com/5ouma/dorg.git",
@@ -89,6 +89,6 @@
   "tap_git_head": "HEAD",
   "ruby_source_path": "Formula/dorg.rb",
   "ruby_source_checksum": {
-    "sha256": "dd8758054cbab62c0a781409b764979b5fef576fe1a75626c818c935f1c42697"
+    "sha256": "cd2554f308e72933e2385aa928213496988c7c770dab26e8fe4236b7f1c14ea0"
   }
 }
