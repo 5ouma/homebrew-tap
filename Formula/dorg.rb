@@ -1,8 +1,8 @@
 class Dorg < Formula
   desc "Organize macOS Dock Items"
   homepage "https://github.com/5ouma/dorg"
-  url "https://github.com/5ouma/dorg/archive/refs/tags/v1.1.2.tar.gz"
-  sha256 "e42e04621f6026d11174c07a7156f4582aaf4f3bad78b33723353f79ef76e8ce"
+  url "https://github.com/5ouma/dorg/archive/refs/tags/v1.1.3.tar.gz"
+  sha256 "7c1737005daa5864a9a3b7f751166bc04643c165fc521d2c8e2419847dca8f6e"
   license "MIT"
   head "https://github.com/5ouma/dorg.git", branch: "main"
 
