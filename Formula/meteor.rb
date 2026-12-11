@@ -1,8 +1,8 @@
 class Meteor < Formula
   desc "Highly configurable CLI tool for writing conventional commits"
   homepage "https://github.com/stefanlogue/meteor"
-  url "https://github.com/stefanlogue/meteor/archive/refs/tags/v0.31.0.tar.gz"
-  sha256 "8c6b5e56ebb31a1ffa94adfa226c970415bae61352699d8849e34773f7e42f91"
+  url "https://github.com/stefanlogue/meteor/archive/refs/tags/v0.32.1.tar.gz"
+  sha256 "1cbd25a4ebbddcbe2050d69cc46c5b8fd837f4fc9cd7cdf3b2d78b314dc44aca"
   license "MIT"
   head "https://github.com/stefanlogue/meteor.git", branch: "main"
 
