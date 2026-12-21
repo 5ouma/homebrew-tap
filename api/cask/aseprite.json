@@ -8,9 +8,9 @@
   ],
   "desc": "Animated sprite editor and pixel art tool",
   "homepage": "https://www.aseprite.org/",
-  "url": "https://github.com/aseprite/aseprite/releases/download/v1.3.18.6/Aseprite-v1.3.18.6-Source.zip",
+  "url": "https://github.com/aseprite/aseprite/releases/download/v1.3.18.7/Aseprite-v1.3.18.7-Source.zip",
   "url_specs": {},
-  "version": "1.3.18.6",
+  "version": "1.3.18.7",
   "autobump": true,
   "no_autobump_message": null,
   "skip_livecheck": false,
@@ -21,7 +21,7 @@
   "pinned": false,
   "pinned_version": null,
   "outdated": false,
-  "sha256": "fa9dd07a0c2a5ec91a4166333296bbb9e5c237933b59875d0cfee849d2358306",
+  "sha256": "51942914c0d714a840e9e4c69a88e5455b83c15c32005f811263773fda620618",
   "artifacts": [
     {
       "uninstall": [
@@ -44,17 +44,30 @@
           "script": {
             "executable": "build-aseprite",
             "args": [
-              "1.3.18.6"
+              "1.3.18.7"
             ]
           }
         }
       ]
     },
     {
-      "app": [
-        "Aseprite.app"
-      ],
-      "target": "/Applications/Aseprite.app"
+      "postflight_steps": [
+        {
+          "steps": [
+            {
+              "command": {
+                "path": "/usr/bin/ditto"
+              },
+              "sudo": true,
+              "type": "run",
+              "args": [
+                "{{staged_path}}/Aseprite.app",
+                "{{appdir}}/Aseprite.app"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "zap": [
