@@ -17,13 +17,22 @@ cask "aseprite" do
   depends_on formula: "ninja"
   depends_on :macos
 
-  app "Aseprite.app"
   generated_script "build-aseprite",
-                   content: File.read("#{__dir__}/../../scripts/build-aseprite")
+                   content: File.read(
+                     Pathname(__dir__).join("../../scripts/build-aseprite").then do |path|
+                       path.file? ? path : "scripts/build-aseprite"
+                     end,
+                   )
   installer script: {
     executable: "build-aseprite",
     args:       [version],
   }
+
+  postflight_steps do
+    run "/usr/bin/ditto",
+        args: ["{{staged_path}}/Aseprite.app", "{{appdir}}/Aseprite.app"],
+        sudo: true
+  end
 
   uninstall trash: "#{appdir}/Aseprite.app"
 

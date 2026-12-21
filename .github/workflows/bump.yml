@@ -60,6 +60,7 @@ jobs:
           tap: ${{ steps.homebrew.outputs.repository-path }}
 
       - name: ✨ Version up Homebrew Packages
+        working-directory: ${{ steps.homebrew.outputs.repository-path }}
         run: brew bump --tap="$GITHUB_REPOSITORY" --{open-pr,no-fork}
         env:
           HOMEBREW_GITHUB_API_TOKEN: ${{ steps.app-token.outputs.token }}
