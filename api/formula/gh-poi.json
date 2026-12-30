@@ -9,17 +9,17 @@
   "license": "MIT",
   "homepage": "https://github.com/seachicken/gh-poi",
   "versions": {
-    "stable": "0.18.8",
+    "stable": "0.18.9",
     "head": "HEAD",
     "bottle": false
   },
   "urls": {
     "stable": {
-      "url": "https://github.com/seachicken/gh-poi/archive/refs/tags/v0.18.8.tar.gz",
+      "url": "https://github.com/seachicken/gh-poi/archive/refs/tags/v0.18.9.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "ced862e575f7aba7b741133c748d1a791c788b24c1c710c7e94cb3f94da04f6f"
+      "checksum": "4bb2b2f4ab67807b3f9cc5de503709e46778698297ed596129499d1324b72297"
     },
     "head": {
       "url": "https://github.com/seachicken/gh-poi.git",
@@ -77,6 +77,6 @@
   "tap_git_head": "HEAD",
   "ruby_source_path": "Formula/gh-poi.rb",
   "ruby_source_checksum": {
-    "sha256": "b176e481af5a845f7ab63ada7d7fbe6532fca71078d23d4d29c58516c532ab26"
+    "sha256": "92b59182e6a2d0db8198797430a61f764355e3cb1c43bcde438a4d90459c3d6c"
   }
 }
