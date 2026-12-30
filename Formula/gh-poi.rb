@@ -1,8 +1,8 @@
 class GhPoi < Formula
   desc "Safely clean up your local branches"
   homepage "https://github.com/seachicken/gh-poi"
-  url "https://github.com/seachicken/gh-poi/archive/refs/tags/v0.18.8.tar.gz"
-  sha256 "ced862e575f7aba7b741133c748d1a791c788b24c1c710c7e94cb3f94da04f6f"
+  url "https://github.com/seachicken/gh-poi/archive/refs/tags/v0.18.9.tar.gz"
+  sha256 "4bb2b2f4ab67807b3f9cc5de503709e46778698297ed596129499d1324b72297"
   license "MIT"
   head "https://github.com/seachicken/gh-poi.git", branch: "main"
 
